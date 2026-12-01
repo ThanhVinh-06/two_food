@@ -11,10 +11,10 @@ Danh sách công việc cụ thể từ thiết kế trên Stitch AI đến tri�
   - Stitch Project ID: `10519557086044100955` (`Two Food - Liquid Glass Food Delivery`)
   - Design System ID: `assets/318a1e66f8224a518a2ea8af954555f1` (từ `DESIGN.md`: canvas `#F4F4F4` / `#0A0A0A`, coral `#FF5A36`, emerald `#10B981`, font `Be Vietnam Pro`, Liquid Glass floating layers).
 - [x] **1.4. Sinh & Tinh chỉnh 4 Màn hình trên Stitch AI MCP:**
-  - Màn hình 1 (`c83060a394b643b38f0132d6204ea359`): **Trang chủ & Khám phá** — `docs/stitch/screen-1-home.html` & `.png`
-  - Màn hình 2 (`d29130241b4d42c4996cde4ae836dfd8`): **Chi tiết món ăn** — `docs/stitch/screen-2-detail.html` & `.png`
-  - Màn hình 3 (`01cdd7f61c54414c9e81e611d3b4f936`): **Giỏ hàng & Thanh toán** — `docs/stitch/screen-3-cart.html` & `.png`
-  - Màn hình 4 (`9fe016139bc24780b8a3aa55d204a6ae` -> `9fe016139bc24780b8a3aa55d24c79a6a`): **Theo dõi đơn hàng** — `docs/stitch/screen-4-tracking.html` & `.png`
+  - Màn hình 1 (`c83060a394b643b38f0132d6204ea359`): **Trang chủ & Khám phá** — `design/stitch/01-trang-chu.png` & `.html`
+  - Màn hình 2 (`d29130241b4d42c4996cde4ae836dfd8`): **Chi tiết món ăn** — `design/stitch/02-chi-tiet-mon-an.png` & `.html`
+  - Màn hình 3 (`28253142ede94a7f81d6cc3190e31ef3`): **Giỏ hàng & Thanh toán** — `design/stitch/03-gio-hang.png` & `.html`
+  - Màn hình 4 (`97f0606b79384a3bb89993594a0a1687`): **Theo dõi đơn hàng** — `design/stitch/04-theo-doi-don-hang.png` & `.html`
 
 ---
 
