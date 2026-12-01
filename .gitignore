@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js / Vite build outputs
+.next/
+out/
+dist/
+build/
+
+# Misc & temp
+.DS_Store
+*.pem
+.env*
+!.env.example
+.playwright-mcp/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
