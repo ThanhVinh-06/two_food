@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "surface-bright": "#f9f9f9",
+        "on-secondary-fixed-variant": "#005236",
+        "inverse-primary": "#ffb4a3",
+        "primary-container": "#ff5a36",
+        "tertiary": "#006879",
+        "background": "#f9f9f9",
+        "primary-fixed-dim": "#ffb4a3",
+        "inverse-surface": "#2f3131",
+        "outline": "#8f7069",
+        "on-error-container": "#93000a",
+        "on-secondary-fixed": "#002113",
+        "surface-container": "#eeeeee",
+        "on-tertiary": "#ffffff",
+        "surface-light": "#FFFFFF",
+        "surface-container-low": "#f3f3f3",
+        "surface-dark": "#151515",
+        "primary": "#b52603",
+        "on-tertiary-fixed": "#001f26",
+        "canvas-dark": "#0A0A0A",
+        "surface-tint": "#b52603",
+        "inverse-on-surface": "#f1f1f1",
+        "surface-container-high": "#e8e8e8",
+        "on-background": "#1a1c1c",
+        "on-secondary-container": "#00714d",
+        "secondary-fixed-dim": "#4edea3",
+        "on-primary-fixed-variant": "#8c1900",
+        "appetizing-coral": "#FF5A36",
+        "on-surface": "#1a1c1c",
+        "on-error": "#ffffff",
+        "on-secondary": "#ffffff",
+        "tertiary-fixed-dim": "#5fd6f1",
+        "on-tertiary-container": "#003039",
+        "secondary": "#006c49",
+        "on-surface-variant": "#5b403a",
+        "error": "#ba1a1a",
+        "surface-variant": "#e2e2e2",
+        "error-container": "#ffdad6",
+        "on-primary-container": "#5a0c00",
+        "secondary-fixed": "#6ffbbe",
+        "canvas-light": "#F4F4F4",
+        "rating-gold": "#F59E0B",
+        "delivery-success": "#10B981",
+        "surface": "#f9f9f9",
+        "on-primary": "#ffffff",
+        "on-primary-fixed": "#3d0600",
+        "surface-container-lowest": "#ffffff",
+        "tertiary-fixed": "#aaedff",
+        "primary-fixed": "#ffdad2",
+        "surface-container-highest": "#e2e2e2",
+        "secondary-container": "#6cf8bb",
+        "outline-variant": "#e3beb6",
+        "on-tertiary-fixed-variant": "#004e5c",
+        "tertiary-container": "#00a0ba",
+        "surface-dim": "#dadada"
+      },
+      "borderRadius": {
+        "DEFAULT": "1rem",
+        "lg": "2rem",
+        "xl": "3rem",
+        "full": "9999px"
+      },
+      "spacing": {
+        "space-xs": "4px",
+        "space-sm": "8px",
+        "gutter": "24px",
+        "space-md": "16px",
+        "space-lg": "20px",
+        "margin": "20px",
+        "space-xl": "24px"
+      },
+      "fontFamily": {
+        "headline-lg-mobile": [
+          "Be Vietnam Pro"
+        ],
+        "body-sm": [
+          "Be Vietnam Pro"
+        ],
+        "headline-md-mobile": [
+          "Be Vietnam Pro"
+        ],
+        "headline-md": [
+          "Be Vietnam Pro"
+        ],
+        "title-card": [
+          "Be Vietnam Pro"
+        ],
+        "body-lg": [
+          "Be Vietnam Pro"
+        ],
+        "headline-lg": [
+          "Be Vietnam Pro"
+        ],
+        "tabular-data": [
+          "Be Vietnam Pro"
+        ]
+      },
+      "fontSize": {
+        "headline-lg-mobile": [
+          "36px",
+          {
+            "lineHeight": "44px",
+            "letterSpacing": "-0.02em",
+            "fontWeight": "700"
+          }
+        ],
+        "body-sm": [
+          "14px",
+          {
+            "lineHeight": "1.5",
+            "fontWeight": "400"
+          }
+        ],
+        "headline-md-mobile": [
+          "24px",
+          {
+            "lineHeight": "32px",
+            "letterSpacing": "-0.015em",
+            "fontWeight": "600"
+          }
+        ],
+        "headline-md": [
+          "28px",
+          {
+            "lineHeight": "36px",
+            "letterSpacing": "-0.015em",
+            "fontWeight": "600"
+          }
+        ],
+        "title-card": [
+          "17px",
+          {
+            "lineHeight": "24px",
+            "fontWeight": "600"
+          }
+        ],
+        "body-lg": [
+          "15px",
+          {
+            "lineHeight": "1.5",
+            "fontWeight": "400"
+          }
+        ],
+        "headline-lg": [
+          "44px",
+          {
+            "lineHeight": "52px",
+            "letterSpacing": "-0.02em",
+            "fontWeight": "700"
+          }
+        ],
+        "tabular-data": [
+          "18px",
+          {
+            "lineHeight": "24px",
+            "fontWeight": "600"
+          }
+        ]
+      }
+    },
+  }
+}</script></head><body class="bg-canvas-light text-on-surface font-body-lg text-body-lg antialiased selection:bg-primary-container selection:text-on-primary"><header class="fixed top-4 inset-x-0 z-50 px-gutter"><div class="h-20 max-w-7xl mx-auto px-gutter rounded-full bg-surface-container-lowest/80 backdrop-blur-[32px] shadow-[inset_0_1px_0_rgba(255,255,255,0.95),0_24px_60px_-20px_rgba(0,0,0,0.18)] flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-lg shrink-0"><a class="flex items-center gap-space-sm" data-path="trang-chu" href="#"><img alt="Two Food Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrA6OTabGjpsc3dd8Z8_nyqyhiemHcERxR9u6ntzUm7BYxTkN6NUFX0HfW_WW4BemMRTg1N_OtnFVEbA1dlxckPVDs5I7SouppnNk1-sfstyIlWHsdgD1rNpvo5CIV5n5ylUgkXDtSMKxQtCsgAdUA_ApP2Qu47zFH9vPVVZZbT3qWWY9H4ji2zDMudj2JDMstxhDf9qJu7y6ziUMJPV3pgMp7LRCiTQqWObSf-nwVhv"/><span class="font-headline-md text-headline-md tracking-tight text-primary font-bold hidden sm:inline">Two Food</span></a><div class="h-6 w-px bg-surface-variant hidden lg:block"></div><button class="hidden lg:flex items-center gap-space-xs text-left px-space-md py-space-xs rounded-full hover:bg-surface-container-high hover:text-on-surface transition-all" type="button"><span class="material-symbols-outlined text-primary text-[20px]">near_me</span><div class="flex flex-col"><span class="text-[11px] uppercase tracking-wider text-on-surface-variant font-medium">Giao đến</span><span class="font-title-card text-title-card text-on-surface leading-tight flex items-center gap-1">Quận 1, TP.HCM <span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span></span></div></button></div><div class="flex-1 max-w-md hidden md:block"><button class="w-full flex items-center justify-between px-space-lg py-space-sm rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface-variant hover:text-on-surface shadow-[inset_0_1px_2px_rgba(0,0,0,0.04)] transition-all" type="button"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">search</span><span class="font-body-sm text-body-sm">Tìm món ăn, quán ngon...</span></div><kbd class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface font-mono text-[11px] font-semibold shadow-sm">⌘K</kbd></button></div><div class="flex items-center gap-space-md shrink-0"><nav class="hidden xl:flex items-center gap-space-xs p-1 rounded-full bg-surface-container-low" data-active-classes="bg-primary text-on-primary font-medium rounded-full shadow-sm"><a class="px-space-lg py-space-xs text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface rounded-full transition-all" data-path="trang-chu" href="#">Trang chủ</a><a class="px-space-lg py-space-xs text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface rounded-full transition-all" data-path="kham-pha" href="#">Khám phá</a><a class="px-space-lg py-space-xs text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface rounded-full transition-all" data-path="don-hang" href="#">Đơn hàng</a></nav><div class="flex items-center gap-space-xs"><button aria-label="Toggle Light/Dark" class="w-10 h-10 rounded-full flex items-center justify-center bg-surface-container-low hover:bg-surface-container-high text-on-surface transition-all backdrop-blur-md" type="button"><span class="material-symbols-outlined text-[20px]">dark_mode</span></button><button class="relative p-0.5 rounded-full ring-2 ring-primary-fixed hover:ring-primary transition-all shrink-0" type="button"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLl9XAm1qR04AsHXrS9u1fDd-qXdMBy-xUnvjmfzomH65gvxiCtu4XKPFENxmMn6GK8zt26O12RaVl9QB_FGh_ulD-8uBXxuYZN24whPmqm2SkHpkkqR_ylabz1Vws9Tb871HmrmhH7lz0MQZZ6a3ZzDFXO0ICeLY8gP0pTn0DTQ-w78IDQyxsgjLS-L1zqZjvckKQqaJjCBWgE-fsPDGYmy_AbpyvUXxi8oT0mFvjDBMac-m2wUatAClLr-RR9K0"/></button></div></div></div></header><main class="w-full pt-20 bg-canvas-light min-h-screen"><div class="flex flex-col w-full pb-32">
+<!-- Sub-navigation: Floating Liquid Glass Bar -->
+<section class="w-full max-w-[1240px] mx-auto px-gutter pt-4 pb-2">
+<div class="w-full flex items-center justify-between gap-space-md py-space-sm px-space-md rounded-full bg-surface-container-lowest/80 backdrop-blur-[32px] shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_12px_32px_-12px_rgba(0,0,0,0.08)]">
+<div class="flex items-center gap-space-sm min-w-0">
+<a class="inline-flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface font-title-card text-title-card text-sm transition-all duration-200 shrink-0" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Quay lại thực đơn</span>
+</a>
+<div class="h-4 w-px bg-surface-variant hidden md:block"></div>
+<nav aria-label="Breadcrumb" class="hidden md:flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant truncate">
+<a class="hover:text-primary transition-colors" href="#">Trang chủ</a>
+<span class="material-symbols-outlined text-[14px] opacity-60">chevron_right</span>
+<a class="hover:text-primary transition-colors truncate" href="#">Quán Cơm Bếp Nhà Sài Gòn</a>
+<span class="material-symbols-outlined text-[14px] opacity-60">chevron_right</span>
+<span class="text-on-surface font-medium truncate">Cơm Tấm Sườn Bì Chả Đặc Biệt</span>
+</nav>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button aria-label="Chia sẻ món ăn" class="w-10 h-10 rounded-full flex items-center justify-center bg-surface-container-low hover:bg-surface-container text-on-surface hover:text-primary transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</button>
+<button aria-label="Lưu vào danh sách yêu thích" class="w-10 h-10 rounded-full flex items-center justify-center bg-surface-container-low hover:bg-surface-container text-on-surface hover:text-primary transition-all duration-200 group" id="favorite-btn" type="button">
+<span class="material-symbols-outlined text-[20px] text-primary transition-transform group-hover:scale-110" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Main 2-Column Bento Detail Layout -->
+<main class="w-full max-w-[1240px] mx-auto px-gutter py-6">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Left Column: Visual Showcase (50% desktop) -->
+<div class="lg:col-span-6 flex flex-col gap-space-md sticky lg:top-28">
+<!-- Hero Dish Frame -->
+<div class="relative w-full aspect-[4/3] rounded-lg overflow-hidden bg-surface-container shadow-[0_20px_40px_-15px_rgba(0,0,0,0.12)] group">
+<img alt="Cơm Tấm Sườn Bì Chả Đặc Biệt - Quán Cơm Bếp Nhà Sài Gòn" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH9OpR-vElLQE7tMB2M_6igrZa_rM_gxExyM2gbTanPvLnxsH2j43FK0iRxTnQFxfvhl7n2nVQIQ_ggJ90WIyGHVDZczdU_wUHoM4kV-GhG16zTzMrX0FdaVDbksx9efpcm87tN28-dgPfKxLXjIiuofhKRV-_aiUCZ0OZmkmR7nSQ9NUoqwbJQAN8WZK1WA_w0-hpsJRXWiV3VqdlA3PTI9PY53cz6tmegu0unMgAusr0hQoh-ByBdE186iX5gTc"/>
+<!-- Subtle Gradient Sheen -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dark/40 via-transparent to-transparent pointer-events-none"></div>
+<!-- Top Left Badge: Best Seller -->
+<div class="absolute top-4 left-4 flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-[24px] shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_8px_20px_rgba(0,0,0,0.15)] text-on-surface">
+<span class="text-base leading-none">🔥</span>
+<span class="font-title-card text-title-card text-xs font-bold tracking-tight">Bán chạy nhất</span>
+</div>
+<!-- Top Right Badge: Rating -->
+<div class="absolute top-4 right-4 flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-[24px] shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_8px_20px_rgba(0,0,0,0.15)] text-on-surface">
+<span class="material-symbols-outlined text-rating-gold text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-title-card text-title-card text-xs font-bold">4.9</span>
+<span class="font-body-sm text-body-sm text-xs text-on-surface-variant">(320 đánh giá)</span>
+</div>
+<!-- Bottom Badges: Speed & Calories -->
+<div class="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
+<div class="flex items-center gap-2 pointer-events-auto">
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-dark/65 backdrop-blur-[20px] text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary-container">timer</span>
+<span class="font-title-card text-title-card text-xs font-semibold">15–20 phút</span>
+</div>
+<div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-dark/65 backdrop-blur-[20px] text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-[16px] text-primary-fixed-dim">local_fire_department</span>
+<span class="font-title-card text-title-card text-xs font-semibold">680 kcal</span>
+</div>
+</div>
+<button aria-label="Xem ảnh toàn màn hình" class="pointer-events-auto p-2 rounded-full bg-surface-container-lowest/80 backdrop-blur-[20px] text-on-surface hover:bg-surface-container-lowest transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px] block">fullscreen</span>
+</button>
+</div>
+</div>
+<!-- Thumbnail Gallery Strip -->
+<div class="grid grid-cols-3 gap-3">
+<button class="group relative aspect-[4/3] rounded-DEFAULT overflow-hidden bg-surface-container shadow-sm transition-transform duration-200 hover:-translate-y-0.5 focus:outline-none" type="button">
+<img alt="Góc chụp sườn cốt lết mật ong" class="w-full h-full object-cover transition-transform group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH9OpR-vElLQE7tMB2M_6igrZa_rM_gxExyM2gbTanPvLnxsH2j43FK0iRxTnQFxfvhl7n2nVQIQ_ggJ90WIyGHVDZczdU_wUHoM4kV-GhG16zTzMrX0FdaVDbksx9efpcm87tN28-dgPfKxLXjIiuofhKRV-_aiUCZ0OZmkmR7nSQ9NUoqwbJQAN8WZK1WA_w0-hpsJRXWiV3VqdlA3PTI9PY53cz6tmegu0unMgAusr0hQoh-ByBdE186iX5gTc"/>
+<div class="absolute inset-0 bg-primary/10 ring-2 ring-primary rounded-DEFAULT"></div>
+<span class="absolute bottom-1.5 left-2 px-2 py-0.5 rounded-full bg-surface-dark/60 text-on-primary text-[10px] font-medium backdrop-blur-sm">Góc chính</span>
+</button>
+<button class="group relative aspect-[4/3] rounded-DEFAULT overflow-hidden bg-surface-container shadow-sm transition-transform duration-200 hover:-translate-y-0.5 focus:outline-none" type="button">
+<img alt="Góc chụp đồ chua và chả trứng hấp" class="w-full h-full object-cover transition-transform group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAynazGCvepDtBHggkYeMMccmcGy2WzahQQ7gMxJXsGjHF-9wHZPOLZpVQaq3AinvIOY_v9Bvxgqx1lpMfJcxQkRr590Z0H_nF0U-1_tdheTEJFr-vO-7_1BxCEfX8sLM2KgT55Wsem8z7Yt6izYxf5JQkA79IvKfkop5YbfcUir4vovv2Iux5mnX_lfvm5bWrD2jmn1zGbmzfP_kN7KCQ_U1XSFmNn3o39arb4qOL6vljbXmJKVOHEmiw9-UmD-Ws"/>
+<div class="absolute inset-0 bg-transparent hover:bg-surface-dark/10 transition-colors"></div>
+<span class="absolute bottom-1.5 left-2 px-2 py-0.5 rounded-full bg-surface-dark/60 text-on-primary text-[10px] font-medium backdrop-blur-sm">Đồ uống kèm</span>
+</button>
+<button class="group relative aspect-[4/3] rounded-DEFAULT overflow-hidden bg-surface-container shadow-sm transition-transform duration-200 hover:-translate-y-0.5 focus:outline-none" type="button">
+<img alt="Góc chụp tráng miệng thanh mát" class="w-full h-full object-cover transition-transform group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCErMZjvC7ulEtcTFk1nk4BV14KjQToE58lypDHA_g7XVwQbDfq92K1p1N6jSlDxOOBnSDvhLOXA5T6SBN1I3D2en6SMXCzg6Le_sSFwDdLd5nBuJlRuuqR5MJ9si4wLzBJmqbaQvQl7hhWhdaJ2srdTUMMiKYGAPGKuUchWlnoU_lOftZIsdRVe4nptxwSI8pYEg3mRMEmzp2EJ7aboJkWx9F6soN4YbTVHazdomh2N7r0vMe3-ObSkYPcD-kdFws"/>
+<div class="absolute inset-0 bg-transparent hover:bg-surface-dark/10 transition-colors"></div>
+<span class="absolute bottom-1.5 left-2 px-2 py-0.5 rounded-full bg-surface-dark/60 text-on-primary text-[10px] font-medium backdrop-blur-sm">Tráng miệng</span>
+</button>
+</div>
+<!-- Trust & Kitchen Promise Micro-card -->
+<div class="p-space-md rounded-DEFAULT bg-surface-container-lowest shadow-[0_4px_16px_rgba(0,0,0,0.03)] flex items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-container/40 text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">verified</span>
+</div>
+<div>
+<p class="font-title-card text-title-card text-xs text-on-surface">Cam kết nguyên liệu tươi sạch 100%</p>
+<p class="font-body-sm text-body-sm text-xs text-on-surface-variant">Sườn tuyển chọn mỗi sáng, nướng than hoa tươi mới</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-delivery-success text-[20px]">task_alt</span>
+</div>
+</div>
+<!-- Right Column: Dish Info & Customization (50% desktop) -->
+<div class="lg:col-span-6 flex flex-col gap-space-lg">
+<!-- Header Info Card -->
+<div class="p-7 rounded-lg bg-surface-container-lowest shadow-[0_8px_30px_rgba(0,0,0,0.04)] flex flex-col gap-space-md">
+<!-- Category & Live Status Pill -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm text-xs">
+<span class="font-semibold text-on-surface">Món chính</span>
+<span>·</span>
+<span>Đậm đà phong vị Sài Gòn</span>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary/10 text-secondary font-title-card text-title-card text-xs">
+<span class="w-2 h-2 rounded-full bg-delivery-success animate-pulse"></span>
+<span>Bếp đang mở · Giao nhanh</span>
+</div>
+</div>
+<!-- Dish Title & Restaurant Meta -->
+<div class="flex flex-col gap-1.5">
+<h1 class="font-headline-md text-headline-md lg:text-[32px] lg:leading-[40px] font-bold text-on-surface tracking-tight">
+              Cơm Tấm Sườn Bì Chả Đặc Biệt
+            </h1>
+<div class="flex flex-wrap items-center gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<span class="font-semibold text-on-surface">Bếp Nhà Sài Gòn</span>
+<span>·</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">location_on</span>
+                1.2km
+              </span>
+<span>·</span>
+<span>Giao từ Quận 1</span>
+</div>
+</div>
+<!-- Price & Discount Tag -->
+<div class="flex items-baseline gap-space-md pt-1">
+<span class="font-headline-md text-headline-md font-bold text-appetizing-coral">65.000đ</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant line-through text-sm">75.000đ</span>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant text-xs font-semibold">-13%</span>
+</div>
+<!-- Detailed Culinary Description -->
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed text-sm">
+            Sườn cốt lết dày thịt ướp sốt mật ong nướng than hoa thơm lừng đậm đà, chả trứng hấp mềm béo ngậy, bì heo trộn thính gạo rang giòn rụm kết hợp cùng trứng ốp la lòng đào và mỡ hành béo ngậy. Kèm đồ chua củ cải cà rốt giòn ngọt và chén nước mắm chua ngọt đặc chế chuẩn vị Sài Gòn.
+          </p>
+</div>
+<!-- Customization Section -->
+<div class="p-7 rounded-lg bg-surface-container-lowest shadow-[0_8px_30px_rgba(0,0,0,0.04)] flex flex-col gap-6">
+<!-- Customization Step 1: Portion Size (Required) -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-primary-container text-on-primary flex items-center justify-center text-xs font-bold">1</span>
+<h2 class="font-title-card text-title-card text-base text-on-surface font-bold">Chọn kích cỡ</h2>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-primary/10 text-primary font-body-sm text-body-sm text-xs font-semibold">Bắt buộc</span>
+</div>
+<!-- Radio Options -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="portion-options">
+<!-- Option 1 (Default Active) -->
+<label class="portion-card relative flex flex-col p-3.5 rounded-DEFAULT bg-primary/5 cursor-pointer transition-all duration-200">
+<input checked="" class="peer sr-only" name="portion-size" type="radio" value="0"/>
+<div class="flex items-center justify-between mb-1">
+<span class="font-title-card text-title-card text-sm font-semibold text-on-surface">Nhỏ (Mặc định)</span>
+<div class="w-4 h-4 rounded-full bg-primary flex items-center justify-center">
+<span class="w-1.5 h-1.5 rounded-full bg-on-primary"></span>
+</div>
+</div>
+<span class="font-body-sm text-body-sm text-xs text-on-surface-variant">1 miếng sườn cốt lết</span>
+<span class="font-tabular-data text-tabular-data text-xs font-bold text-primary mt-2">0đ</span>
+</label>
+<!-- Option 2 -->
+<label class="portion-card relative flex flex-col p-3.5 rounded-DEFAULT bg-surface-container-low hover:bg-surface-container cursor-pointer transition-all duration-200">
+<input class="peer sr-only" name="portion-size" type="radio" value="10000"/>
+<div class="flex items-center justify-between mb-1">
+<span class="font-title-card text-title-card text-sm font-semibold text-on-surface">Vừa</span>
+<div class="w-4 h-4 rounded-full bg-surface-variant flex items-center justify-center"></div>
+</div>
+<span class="font-body-sm text-body-sm text-xs text-on-surface-variant">Thêm cơm &amp; đồ chua</span>
+<span class="font-tabular-data text-tabular-data text-xs font-bold text-on-surface mt-2">+10.000đ</span>
+</label>
+<!-- Option 3 -->
+<label class="portion-card relative flex flex-col p-3.5 rounded-DEFAULT bg-surface-container-low hover:bg-surface-container cursor-pointer transition-all duration-200">
+<input class="peer sr-only" name="portion-size" type="radio" value="20000"/>
+<div class="flex items-center justify-between mb-1">
+<span class="font-title-card text-title-card text-sm font-semibold text-on-surface">Lớn</span>
+<div class="w-4 h-4 rounded-full bg-surface-variant flex items-center justify-center"></div>
+</div>
+<span class="font-body-sm text-body-sm text-xs text-on-surface-variant">Sườn khổng lồ, x2 chả</span>
+<span class="font-tabular-data text-tabular-data text-xs font-bold text-on-surface mt-2">+20.000đ</span>
+</label>
+</div>
+</div>
+<div class="h-px bg-surface-container"></div>
+<!-- Customization Step 2: Toppings & Add-ons (Multi-select) -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center text-xs font-bold">2</span>
+<h2 class="font-title-card text-title-card text-base text-on-surface font-bold">Món ăn kèm &amp; Topping thêm</h2>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-body-sm text-body-sm text-xs">Tùy chọn</span>
+</div>
+<!-- Checkbox List -->
+<div class="flex flex-col gap-2.5" id="toppings-list">
+<!-- Topping 1 (Checked by default) -->
+<label class="topping-item flex items-center justify-between p-3.5 rounded-DEFAULT bg-surface-container-lowest hover:bg-surface-container-low cursor-pointer transition-all duration-150">
+<div class="flex items-center gap-3">
+<input checked="" class="w-5 h-5 rounded accent-primary-container cursor-pointer" name="topping" type="checkbox" value="8000"/>
+<div class="flex flex-col">
+<span class="font-title-card text-title-card text-sm text-on-surface font-semibold">Trứng ốp la lòng đào thêm</span>
+<span class="font-body-sm text-body-sm text-xs text-on-surface-variant">Trứng gà ta chiên giòn viền lòng đào béo</span>
+</div>
+</div>
+<span class="font-tabular-data text-tabular-data text-sm font-semibold text-appetizing-coral">+8.000đ</span>
+</label>
+<!-- Topping 2 -->
+<label class="topping-item flex items-center justify-between p-3.5 rounded-DEFAULT bg-surface-container-lowest hover:bg-surface-container-low cursor-pointer transition-all duration-150">
+<div class="flex items-center gap-3">
+<input class="w-5 h-5 rounded accent-primary-container cursor-pointer" name="topping" type="checkbox" value="12000"/>
+<div class="flex flex-col">
+<span class="font-title-card text-title-card text-sm text-on-surface font-semibold">Chả trứng hấp thêm</span>
+<span class="font-body-sm text-body-sm text-xs text-on-surface-variant">Thịt xay nấm mèo trứng muối mềm ngọt</span>
+</div>
+</div>
+<span class="font-tabular-data text-tabular-data text-sm font-semibold text-on-surface">+12.000đ</span>
+</label>
+<!-- Topping 3 -->
+<label class="topping-item flex items-center justify-between p-3.5 rounded-DEFAULT bg-surface-container-lowest hover:bg-surface-container-low cursor-pointer transition-all duration-150">
+<div class="flex items-center gap-3">
+<input class="w-5 h-5 rounded accent-primary-container cursor-pointer" name="topping" type="checkbox" value="10000"/>
+<div class="flex flex-col">
+<span class="font-title-card text-title-card text-sm text-on-surface font-semibold">Canh sườn chua nóng hổi</span>
+<span class="font-body-sm text-body-sm text-xs text-on-surface-variant">Nấu cà chua, dọc mùng giòn sần sật</span>
+</div>
+</div>
+<span class="font-tabular-data text-tabular-data text-sm font-semibold text-on-surface">+10.000đ</span>
+</label>
+<!-- Topping 4 -->
+<label class="topping-item flex items-center justify-between p-3.5 rounded-DEFAULT bg-surface-container-lowest hover:bg-surface-container-low cursor-pointer transition-all duration-150">
+<div class="flex items-center gap-3">
+<input class="w-5 h-5 rounded accent-primary-container cursor-pointer" name="topping" type="checkbox" value="5000"/>
+<div class="flex flex-col">
+<span class="font-title-card text-title-card text-sm text-on-surface font-semibold">Tóp mỡ giòn mắm tỏi</span>
+<span class="font-body-sm text-body-sm text-xs text-on-surface-variant">Giòn rụm thơm lừng sốt cay mặn nhẹ</span>
+</div>
+</div>
+<span class="font-tabular-data text-tabular-data text-sm font-semibold text-on-surface">+5.000đ</span>
+</label>
+</div>
+</div>
+<div class="h-px bg-surface-container"></div>
+<!-- Customization Step 3: Kitchen Note -->
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center text-xs font-bold">3</span>
+<h2 class="font-title-card text-title-card text-base text-on-surface font-bold">Ghi chú cho nhà bếp</h2>
+</div>
+<span class="font-body-sm text-body-sm text-xs text-on-surface-variant">Tối đa 150 ký tự</span>
+</div>
+<div class="relative">
+<textarea class="w-full p-4 rounded-DEFAULT bg-surface-container-low hover:bg-surface-container focus:bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/60 font-body-sm text-body-sm outline-none transition-all duration-200 resize-none shadow-[inset_0_1px_2px_rgba(0,0,0,0.04)]" maxlength="150" placeholder="Ví dụ: Không mỡ hành, để nước mắm riêng, sườn nướng chín kỹ..." rows="3"></textarea>
+<span class="material-symbols-outlined absolute bottom-3 right-3 text-[18px] text-on-surface-variant/40 pointer-events-none">edit_note</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Suggested Add-ons Section -->
+<section class="w-full max-w-[1240px] mx-auto px-gutter pt-8 pb-12">
+<div class="flex flex-col gap-space-lg">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface tracking-tight">Gợi ý dùng kèm ngon tuyệt đỉnh</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Các món nước mát lạnh và khai vị chuẩn gu cho bữa trưa tròn vị</p>
+</div>
+<div class="hidden sm:flex items-center gap-2">
+<button aria-label="Gợi ý trước" class="w-9 h-9 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button aria-label="Gợi ý kế tiếp" class="w-9 h-9 rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface flex items-center justify-center transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- 3 Card Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Add-on Card 1 -->
+<div class="group flex flex-col rounded-lg bg-surface-container-lowest p-4 shadow-[0_8px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_36px_rgba(0,0,0,0.08)] transition-all duration-300">
+<div class="relative w-full aspect-square rounded-DEFAULT overflow-hidden bg-surface-container mb-3.5">
+<img alt="Trà Đào Cam Sả Tươi Mát" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAynazGCvepDtBHggkYeMMccmcGy2WzahQQ7gMxJXsGjHF-9wHZPOLZpVQaq3AinvIOY_v9Bvxgqx1lpMfJcxQkRr590Z0H_nF0U-1_tdheTEJFr-vO-7_1BxCEfX8sLM2KgT55Wsem8z7Yt6izYxf5JQkA79IvKfkop5YbfcUir4vovv2Iux5mnX_lfvm5bWrD2jmn1zGbmzfP_kN7KCQ_U1XSFmNn3o39arb4qOL6vljbXmJKVOHEmiw9-UmD-Ws"/>
+<div class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-surface-dark/70 backdrop-blur-md text-on-primary text-[11px] font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-tertiary-fixed">eco</span>
+<span>Giải ngấy cực đã</span>
+</div>
+</div>
+<div class="flex flex-col flex-1 justify-between gap-3">
+<div>
+<h3 class="font-title-card text-title-card text-base font-bold text-on-surface group-hover:text-primary transition-colors">Trà Đào Cam Sả Tươi Mát</h3>
+<p class="font-body-sm text-body-sm text-xs text-on-surface-variant mt-1 line-clamp-2">Vị trà thanh mát kết hợp sả đập dập thơm nồng cùng miếng đào ngâm giòn ngọt mọng nước.</p>
+</div>
+<div class="flex items-center justify-between pt-2">
+<div class="flex flex-col">
+<span class="font-tabular-data text-tabular-data text-base font-bold text-on-surface">32.000đ</span>
+<span class="text-[11px] text-delivery-success font-medium">Bán chạy #1 đồ uống</span>
+</div>
+<button class="inline-flex items-center gap-1 px-4 py-2 rounded-full bg-surface-container-low hover:bg-primary-container text-on-surface hover:text-on-primary font-title-card text-title-card text-xs font-semibold transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>Thêm</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Add-on Card 2 -->
+<div class="group flex flex-col rounded-lg bg-surface-container-lowest p-4 shadow-[0_8px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_36px_rgba(0,0,0,0.08)] transition-all duration-300">
+<div class="relative w-full aspect-square rounded-DEFAULT overflow-hidden bg-surface-container mb-3.5">
+<img alt="Chè Khúc Bạch Hạnh Nhân" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCErMZjvC7ulEtcTFk1nk4BV14KjQToE58lypDHA_g7XVwQbDfq92K1p1N6jSlDxOOBnSDvhLOXA5T6SBN1I3D2en6SMXCzg6Le_sSFwDdLd5nBuJlRuuqR5MJ9si4wLzBJmqbaQvQl7hhWhdaJ2srdTUMMiKYGAPGKuUchWlnoU_lOftZIsdRVe4nptxwSI8pYEg3mRMEmzp2EJ7aboJkWx9F6soN4YbTVHazdomh2N7r0vMe3-ObSkYPcD-kdFws"/>
+<div class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-surface-dark/70 backdrop-blur-md text-on-primary text-[11px] font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-rating-gold">stars</span>
+<span>Tráng miệng signature</span>
+</div>
+</div>
+<div class="flex flex-col flex-1 justify-between gap-3">
+<div>
+<h3 class="font-title-card text-title-card text-base font-bold text-on-surface group-hover:text-primary transition-colors">Chè Khúc Bạch Hạnh Nhân</h3>
+<p class="font-body-sm text-body-sm text-xs text-on-surface-variant mt-1 line-clamp-2">Khúc bạch sữa mềm tan, nước đường phèn dịu ngọt kết hợp vải thiều thơm mọng và hạnh nhân lát nướng giòn.</p>
+</div>
+<div class="flex items-center justify-between pt-2">
+<div class="flex flex-col">
+<span class="font-tabular-data text-tabular-data text-base font-bold text-on-surface">35.000đ</span>
+<span class="text-[11px] text-on-surface-variant">Ngọt thanh vừa vị</span>
+</div>
+<button class="inline-flex items-center gap-1 px-4 py-2 rounded-full bg-surface-container-low hover:bg-primary-container text-on-surface hover:text-on-primary font-title-card text-title-card text-xs font-semibold transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>Thêm</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Add-on Card 3 -->
+<div class="group flex flex-col rounded-lg bg-surface-container-lowest p-4 shadow-[0_8px_24px_rgba(0,0,0,0.04)] hover:shadow-[0_16px_36px_rgba(0,0,0,0.08)] transition-all duration-300">
+<div class="relative w-full aspect-square rounded-DEFAULT overflow-hidden bg-surface-container mb-3.5">
+<img alt="Khoai Tây Chiên Xóc Muối Rong Biển" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABON_dDl-1isPh1OyCuH2mJTv5pjwRDWB290MXd42YtgAtAP51TlEz3sgd1Do_kOoda6Xf33M0MzwVDcXKdrJVBr8hTR9N-ce20ETeXls5UQURZm8BTPi9MMcWRaRBgqktFjSzXbRW3dDcua7jDAwJhfTC0Aqcq59zjS5AKds0ieVQPo6fqtkemEEomF0oymYyLEDfAN5z8cBDkPlt036z9nHWDC3_10xq88PaDK3S3ac_j1SOKLsNKuFpB7vmNTE"/>
+<div class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-surface-dark/70 backdrop-blur-md text-on-primary text-[11px] font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary-fixed-dim">thumb_up</span>
+<span>Khai vị vui miệng</span>
+</div>
+</div>
+<div class="flex flex-col flex-1 justify-between gap-3">
+<div>
+<h3 class="font-title-card text-title-card text-base font-bold text-on-surface group-hover:text-primary transition-colors">Khoai Tây Chiên Rong Biển</h3>
+<p class="font-body-sm text-body-sm text-xs text-on-surface-variant mt-1 line-clamp-2">Khoai tây chiên vàng ươm giòn rụm bên ngoài xóc muối rong biển vị umami đậm đà kèm sốt béo ngậy.</p>
+</div>
+<div class="flex items-center justify-between pt-2">
+<div class="flex flex-col">
+<span class="font-tabular-data text-tabular-data text-base font-bold text-on-surface">29.000đ</span>
+<span class="text-[11px] text-on-surface-variant">Tặng kèm sốt cay</span>
+</div>
+<button class="inline-flex items-center gap-1 px-4 py-2 rounded-full bg-surface-container-low hover:bg-primary-container text-on-surface hover:text-on-primary font-title-card text-title-card text-xs font-semibold transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+<span>Thêm</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sticky Liquid Glass Bottom Action Bar (WWDC / iOS 26 Apple Liquid Glass Standard) -->
+<aside aria-label="Thanh thao tác đặt hàng nhanh" class="fixed bottom-6 inset-x-0 z-50 px-gutter pointer-events-none">
+<div class="max-w-4xl mx-auto pointer-events-auto rounded-full bg-surface-container-lowest/80 backdrop-blur-[32px] saturate-[180%] shadow-[inset_0_1px_0_rgba(255,255,255,0.95),0_20px_50px_-10px_rgba(0,0,0,0.22),0_0_0_1px_rgba(0,0,0,0.06)] px-4 py-2.5 sm:px-6 sm:py-3 flex items-center justify-between gap-space-md transition-all">
+<!-- Subtotal Calculation Details -->
+<div class="flex flex-col min-w-0">
+<span class="font-body-sm text-body-sm text-xs text-on-surface-variant truncate" id="order-summary-caption">
+          Tạm tính (1 phần + 1 topping)
+        </span>
+<div class="flex items-baseline gap-1.5">
+<span class="font-tabular-data text-tabular-data text-lg sm:text-xl font-bold text-on-surface" id="dynamic-total-price">
+            73.000đ
+          </span>
+<span class="text-[10px] text-on-surface-variant hidden sm:inline">Đã bao gồm VAT</span>
+</div>
+</div>
+<!-- Quantity Stepper: Liquid Glass Capsule Pill -->
+<div class="flex items-center gap-2 px-2 py-1 rounded-full bg-surface-container-low/90 backdrop-blur-md shadow-inner shrink-0">
+<button aria-label="Giảm số lượng" class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface hover:text-primary flex items-center justify-center transition-all duration-150 shadow-sm active:scale-95 disabled:opacity-40" id="btn-qty-minus" type="button">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+<span class="w-7 text-center font-tabular-data text-tabular-data text-sm font-bold text-on-surface" id="order-quantity">1</span>
+<button aria-label="Tăng số lượng" class="w-8 h-8 rounded-full bg-surface-container-lowest text-on-surface hover:text-primary flex items-center justify-center transition-all duration-150 shadow-sm active:scale-95" id="btn-qty-plus" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+<!-- Main CTA Button: Appetizing Coral Glass Glow -->
+<button class="inline-flex items-center justify-center gap-2 px-5 sm:px-7 py-3 rounded-full bg-primary-container hover:bg-primary text-on-primary font-title-card text-title-card text-sm sm:text-base font-bold shadow-[0_8px_20px_-4px_rgba(255,90,54,0.45)] hover:shadow-[0_12px_28px_-4px_rgba(255,90,54,0.6)] active:scale-[0.98] transition-all duration-200 shrink-0" id="btn-add-to-cart" type="button">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+<span id="btn-cta-label">Thêm vào giỏ · 73.000đ</span>
+<span class="material-symbols-outlined text-[18px] hidden sm:inline">arrow_forward</span>
+</button>
+</div>
+</aside>
+<!-- Dynamic Pricing & Micro-interactions Script -->
+<script>
+    (function() {
+      const BASE_PRICE = 65000;
+      let currentQuantity = 1;
+      let portionPrice = 0;
+      let toppingsPrice = 8000; // Trứng ốp la checked by default
+
+      const qtyDisplay = document.getElementById('order-quantity');
+      const minusBtn = document.getElementById('btn-qty-minus');
+      const plusBtn = document.getElementById('btn-qty-plus');
+      const dynamicTotal = document.getElementById('dynamic-total-price');
+      const ctaLabel = document.getElementById('btn-cta-label');
+      const summaryCaption = document.getElementById('order-summary-caption');
+      const addToCartBtn = document.getElementById('btn-add-to-cart');
+      const favoriteBtn = document.getElementById('favorite-btn');
+
+      function formatVND(amount) {
+        return amount.toLocaleString('vi-VN') + 'đ';
+      }
+
+      function updatePricing() {
+        const unitPrice = BASE_PRICE + portionPrice + toppingsPrice;
+        const total = unitPrice * currentQuantity;
+
+        // Count selected toppings
+        const checkedToppings = document.querySelectorAll('input[name="topping"]:checked').length;
+        const toppingText = checkedToppings > 0 ? ' + ' + checkedToppings + ' topping' : '';
+        summaryCaption.textContent = 'Tạm tính (' + currentQuantity + ' phần' + toppingText + ')';
+
+        dynamicTotal.textContent = formatVND(total);
+        ctaLabel.textContent = 'Thêm vào giỏ · ' + formatVND(total);
+      }
+
+      // Radio Portion logic
+      const portionInputs = document.querySelectorAll('input[name="portion-size"]');
+      portionInputs.forEach(function(radio) {
+        radio.addEventListener('change', function(e) {
+          portionPrice = parseInt(e.target.value, 10);
+          
+          // Visual highlight active card
+          document.querySelectorAll('.portion-card').forEach(function(card) {
+            card.classList.remove('bg-primary/5', 'ring-2', 'ring-primary');
+            card.classList.add('bg-surface-container-low');
+            const dot = card.querySelector('div > div');
+            if (dot) {
+              dot.className = 'w-4 h-4 rounded-full bg-surface-variant flex items-center justify-center';
+              dot.innerHTML = '';
+            }
+          });
+
+          const currentCard = e.target.closest('.portion-card');
+          if (currentCard) {
+            currentCard.classList.remove('bg-surface-container-low');
+            currentCard.classList.add('bg-primary/5');
+            const dot = currentCard.querySelector('div > div');
+            if (dot) {
+              dot.className = 'w-4 h-4 rounded-full bg-primary flex items-center justify-center';
+              dot.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-on-primary"></span>';
+            }
+          }
+
+          updatePricing();
+        });
+      });
+
+      // Checkbox Toppings logic
+      const toppingCheckboxes = document.querySelectorAll('input[name="topping"]');
+      toppingCheckboxes.forEach(function(chk) {
+        chk.addEventListener('change', function() {
+          let sum = 0;
+          toppingCheckboxes.forEach(function(item) {
+            if (item.checked) {
+              sum += parseInt(item.value, 10);
+            }
+          });
+          toppingsPrice = sum;
+          updatePricing();
+        });
+      });
+
+      // Quantity buttons
+      minusBtn.addEventListener('click', function() {
+        if (currentQuantity > 1) {
+          currentQuantity--;
+          qtyDisplay.textContent = currentQuantity;
+          minusBtn.disabled = currentQuantity === 1;
+          updatePricing();
+        }
+      });
+
+      plusBtn.addEventListener('click', function() {
+        if (currentQuantity < 99) {
+          currentQuantity++;
+          qtyDisplay.textContent = currentQuantity;
+          minusBtn.disabled = false;
+          updatePricing();
+        }
+      });
+
+      // Favorite toggle
+      let isFav = true;
+      if (favoriteBtn) {
+        favoriteBtn.addEventListener('click', function() {
+          isFav = !isFav;
+          const heartIcon = favoriteBtn.querySelector('.material-symbols-outlined');
+          if (isFav) {
+            heartIcon.style.fontVariationSettings = "'FILL' 1";
+            heartIcon.classList.add('text-primary');
+          } else {
+            heartIcon.style.fontVariationSettings = "'FILL' 0";
+            heartIcon.classList.remove('text-primary');
+          }
+        });
+      }
+
+      // Add to Cart feedback animation
+      if (addToCartBtn) {
+        addToCartBtn.addEventListener('click', function() {
+          const originalText = ctaLabel.textContent;
+          ctaLabel.textContent = 'Đã thêm vào giỏ!';
+          addToCartBtn.classList.add('bg-secondary');
+          setTimeout(function() {
+            ctaLabel.textContent = originalText;
+            addToCartBtn.classList.remove('bg-secondary');
+          }, 1400);
+        });
+      }
+
+      // Initialize defaults
+      minusBtn.disabled = true;
+      updatePricing();
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest/80 backdrop-blur-xl mt-space-xl"><div class="max-w-7xl mx-auto px-gutter py-space-xl flex flex-col md:flex-row items-center justify-between gap-space-lg text-on-surface-variant font-body-sm text-body-sm"><div class="flex items-center gap-space-sm"><img alt="Two Food Logo" class="h-6 w-auto object-contain opacity-80" src="https://lh3.googleusercontent.com/aida/ALJJyrA6OTabGjpsc3dd8Z8_nyqyhiemHcERxR9u6ntzUm7BYxTkN6NUFX0HfW_WW4BemMRTg1N_OtnFVEbA1dlxckPVDs5I7SouppnNk1-sfstyIlWHsdgD1rNpvo5CIV5n5ylUgkXDtSMKxQtCsgAdUA_ApP2Qu47zFH9vPVVZZbT3qWWY9H4ji2zDMudj2JDMstxhDf9qJu7y6ziUMJPV3pgMp7LRCiTQqWObSf-nwVhv"/><span class="font-semibold text-on-surface">Two Food Inc.</span><span>© 2026. Chuẩn mực phong vị ẩm thực thế hệ mới.</span></div><div class="flex flex-wrap items-center gap-space-lg"><a class="hover:text-primary transition-colors" href="#">Trung tâm trợ giúp</a><a class="hover:text-primary transition-colors" href="#">Chính sách bảo mật</a><a class="hover:text-primary transition-colors" href="#">Điều khoản giao dịch</a><a class="hover:text-primary transition-colors" href="#">Hợp tác nhà hàng</a></div></div></footer></body></html>

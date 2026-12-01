@@ -7,15 +7,14 @@ Danh sách công việc cụ thể từ thiết kế trên Stitch AI đến tri�
 ## Giai đoạn 1: Khởi tạo Repo & Thiết lập Design System trên Stitch AI MCP
 - [x] **1.1. Phân tích đề bài & Tham chiếu phong cách:** Chốt yêu cầu 4 màn hình (`Trang chủ`, `Chi tiết món ăn`, `Giỏ hàng`, `Theo dõi đơn hàng`), trích xuất thông số Liquid Glass từ `liquidglassdesign.com` và nguyên lý motion từ `animations.dev`.
 - [x] **1.2. Kết nối & kiểm tra GitHub Repo:** Liên kết `d:\CNPM` với `https://github.com/ThanhVinh-06/two_food.git` và đẩy tài liệu phân tích nền tảng lên nhánh `main`.
-- [ ] **1.3. Tạo Stitch Project & Design System (`stitch` MCP):**
-  - Tạo project mới trên Stitch: `Two Food - Apple Liquid Glass Food Delivery`.
-  - Khởi tạo/Upload `DESIGN.md` & Design System cho Stitch: bảng màu Light/Dark trung tính sạch + điểm nhấn cam/san hô ẩm thực tinh tế (`#FF5A36` / `#FF6B4A`), font `Plus Jakarta Sans` / `Be Vietnam Pro` hiển thị tiếng Việt sắc nét, bo góc mềm Apple (`16px–28px`), bề mặt kính nổi Liquid Glass.
-- [ ] **1.4. Sinh & Tinh chỉnh 4 Màn hình trên Stitch AI MCP:**
-  - Màn hình 1: **Trang chủ (Desktop & Mobile)** — Header kính nổi, Spotlight search, Category pills, Bento/Grid món ăn, Floating cart bar.
-  - Màn hình 2: **Chi tiết món ăn** — Ảnh hero món, thông số, tùy chọn Size/Topping, sticky glass action bar.
-  - Màn hình 3: **Giỏ hàng & Thanh toán** — Danh sách món tùy biến, voucher, địa chỉ, phương thức thanh toán, bảng tổng kết kính.
-  - Màn hình 4: **Theo dõi đơn hàng** — Live status timeline 4 bước, bản đồ lộ trình tối giản, thẻ thông tin tài xế nổi dạng kính.
-  - Lưu ảnh tham chiếu & mã HTML/CSS từ Stitch để đối chiếu chính xác khi code.
+- [x] **1.3. Tạo Stitch Project & Design System (`stitch` MCP):**
+  - Stitch Project ID: `10519557086044100955` (`Two Food - Liquid Glass Food Delivery`)
+  - Design System ID: `assets/318a1e66f8224a518a2ea8af954555f1` (từ `DESIGN.md`: canvas `#F4F4F4` / `#0A0A0A`, coral `#FF5A36`, emerald `#10B981`, font `Be Vietnam Pro`, Liquid Glass floating layers).
+- [x] **1.4. Sinh & Tinh chỉnh 4 Màn hình trên Stitch AI MCP:**
+  - Màn hình 1 (`c83060a394b643b38f0132d6204ea359`): **Trang chủ & Khám phá** — `docs/stitch/screen-1-home.html` & `.png`
+  - Màn hình 2 (`d29130241b4d42c4996cde4ae836dfd8`): **Chi tiết món ăn** — `docs/stitch/screen-2-detail.html` & `.png`
+  - Màn hình 3 (`01cdd7f61c54414c9e81e611d3b4f936`): **Giỏ hàng & Thanh toán** — `docs/stitch/screen-3-cart.html` & `.png`
+  - Màn hình 4 (`9fe016139bc24780b8a3aa55d204a6ae` -> `9fe016139bc24780b8a3aa55d24c79a6a`): **Theo dõi đơn hàng** — `docs/stitch/screen-4-tracking.html` & `.png`
 
 ---
 
